@@ -1,0 +1,73 @@
+/* DARK MODE */
+body.dark {
+  background: #121212;
+  color: white;
+}
+
+/* LIGHT MODE */
+body.light {
+  background: #f4f6f8;
+  color: #111;
+}
+
+/* Layout */
+.home {
+  padding: 20px;
+  padding-bottom: 120px;
+}
+
+.theme-btn {
+  margin-bottom: 20px;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+/* Song Grid */
+.song-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+}
+
+/* Song Card – Dark */
+body.dark .song-card {
+  background: #1e1e1e;
+  color: white;
+}
+
+/* Song Card – Light */
+body.light .song-card {
+  background: white;
+  color: #111;
+  border: 1px solid #ddd;
+}
+
+.song-card {
+  padding: 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.song-card:hover {
+  transform: scale(1.05);
+}
+
+.song-title {
+  font-weight: bold;
+}
+
+.song-artist {
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+/* Player */
+.player {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  padding: 12px;
+  background: #181818;
+  color: white;
+}
